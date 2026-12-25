@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prince Biswas | AWS Cloud and DevOps</title>
+<meta name="description" content="Portfolio of Prince Biswas, aspiring AWS Cloud and DevOps engineer: AWS, Jenkins, GitHub Actions and Docker projects.">
+<meta property="og:title" content="Prince Biswas | AWS Cloud and DevOps">
+<meta property="og:image" content="https://mrprijat.github.io/Portfolio-/profile.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2308142b'/><text x='16' y='22' font-size='15' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23e0a458'>PB</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#08142b;--panel:#0e2040;--line:#24406c;--text:#eef2f8;--muted:#aebbd3;--amber:#e0a458}
+*{box-sizing:border-box;margin:0;padding:0}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{background:var(--bg);color:var(--text);font:16px/1.65 'IBM Plex Sans',system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.1}
+a{color:var(--amber)}
+a:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1040px;margin:auto;padding:0 22px}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:20px;padding-bottom:12px}
+nav a{color:var(--muted);text-decoration:none;margin-right:18px}
+nav b{font-family:'Bricolage Grotesque',sans-serif}
+header{background:radial-gradient(ellipse at 75% 45%,#24467a 0,transparent 60%)}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:end}
+.intro{align-self:center;padding:40px 0}
+h1{font-size:clamp(3rem,8vw,5.6rem);font-weight:800;letter-spacing:-.02em}
+.role{font-size:1.35rem;color:var(--amber);margin:14px 0}
+.intro p{max-width:52ch;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{border:1px solid var(--amber);border-radius:6px;padding:10px 18px;text-decoration:none;font-weight:600}
+.btn.main{background:var(--amber);color:#08142b}
+[hidden]{display:none!important}
+.hero img{width:100%;display:block;-webkit-mask:radial-gradient(ellipse 72% 78% at 50% 48%,#000 62%,transparent 100%);mask:radial-gradient(ellipse 72% 78% at 50% 48%,#000 62%,transparent 100%)}
+section{padding-top:64px}
+h2{font-size:2rem;margin-bottom:22px}
+.project{display:grid;grid-template-columns:1fr 1.5fr;gap:12px 36px;border-top:1px solid var(--line);padding:30px 0}
+h3{font-size:1.45rem;margin-bottom:8px}
+.project p{color:var(--muted);margin-bottom:10px}
+.project strong{color:var(--text)}
+.flow{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 0;list-style:none}
+.flow li{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:4px 12px;font-size:.88rem;position:relative;margin-right:26px}
+.flow li:not(:last-child)::after{content:"";position:absolute;left:100%;top:50%;width:26px;border-top:2px solid var(--amber)}
+dl{display:grid;grid-template-columns:200px 1fr;border-top:1px solid var(--line)}
+dt,dd{padding:12px 0;border-bottom:1px solid var(--line)}
+dt{font-weight:600}
+dd{color:var(--muted)}
+footer{margin-top:72px;background:var(--panel);padding:44px 0}
+footer p{color:var(--muted)}
+@media(max-width:720px){
+.hero,.project{grid-template-columns:1fr}
+.hero img{max-width:420px;margin:auto;order:-1}
+.intro{padding:0 0 20px}
+dl{grid-template-columns:1fr}
+dt{border:0;padding-bottom:0}
+dd{padding-top:2px}
+}
+</style>
+</head>
+<body>
+<header>
+<nav class="wrap"><b>Prince Biswas</b><div><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
+<div class="wrap hero">
+<div class="intro">
+<h1>Prince Biswas</h1>
+<p class="role">Aspiring AWS Cloud and DevOps engineer</p>
+<p>MCA graduate from Kalyani Government Engineering College. I build and automate infrastructure with AWS, Jenkins, GitHub Actions and Docker, and I’m looking for an entry-level Cloud or DevOps role.</p>
+<div class="btns"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="https://github.com/mrPrijat">GitHub</a><a class="btn" href="https://www.linkedin.com/in/mr-prince-biswas/">LinkedIn</a><a class="btn" id="cv" href="resume.pdf" hidden>Download résumé</a></div>
+</div>
+<img src="profile.jpg" width="720" height="851" alt="Portrait of Prince Biswas in glasses and a black suit">
+</div>
+</header>
+<main class="wrap">
+<section id="projects">
+<h2>Projects</h2>
+
+<article class="project">
+<div><h3>Highly available web app on AWS</h3><a href="https://github.com/mrPrijat/Highly-Available-Web-App-EC2-ALB-ASG">View the code and report</a></div>
+<div><p><strong>Goal:</strong> keep a website running when a server or its app fails.</p>
+<p>Built a two-AZ VPC with private subnets and NAT gateways, Apache on EC2 behind an Application Load Balancer, chained security groups, IMDSv2 and Session Manager access.</p>
+<p><strong>Result:</strong> scaled from 2 to 4 instances under load, replaced failed servers on its own and passed a simulated zone failure.</p></div>
+<ul class="flow" aria-label="Request path"><li>Visitor</li><li>Load balancer</li><li>EC2 in two zones</li><li>Auto Scaling</li></ul>
+</article>
+
+<article class="project">
+<div><h3>CI/CD pipeline for a Django notes app</h3><a href="https://github.com/mrPrijat/Django-For-DevOps-CICD">View the code</a></div>
+<div><p><strong>Goal:</strong> build and ship a Django and React app through one pipeline.</p>
+<p>Wrote a Dockerfile and a declarative Jenkinsfile, reused Groovy shared library steps, and ran the container with Docker Compose.</p>
+<p><strong>Result:</strong> a pipeline on a Jenkins agent that builds, runs and publishes the image.</p></div>
+<ul class="flow" aria-label="Pipeline stages"><li>Clone</li><li>Build image</li><li>Run with Compose</li><li>Push to Docker Hub</li></ul>
+</article>
+
+<article class="project">
+<div><h3>Static website deployment to Amazon S3</h3><a href="https://github.com/mrPrijat/staticWeb-gitHub-Action-IAM-aws-s3">View the report</a></div>
+<div><p><strong>Goal:</strong> publish a trust’s website without manual uploads.</p>
+<p>Automated deployment with GitHub Actions, a least-privilege IAM policy, GitHub Secrets and e-mail alerts with logs when a run fails.</p>
+<p><strong>Result:</strong> every push to main updates the site. CloudFront HTTPS is in progress.</p></div>
+<ul class="flow" aria-label="Deployment path"><li>git push</li><li>GitHub Actions</li><li>aws s3 sync</li><li>S3 website</li></ul>
+</article>
+
+<article class="project">
+<div><h3>Jenkins CI pipeline for Java</h3><a href="https://github.com/mrPrijat/java--jenkins-test">View the code and setup notes</a></div>
+<div><p><strong>Goal:</strong> build and test a Java app on every push.</p>
+<p>Set up a Jenkins controller and SSH agent on separate EC2 instances, connected a GitHub webhook and wrote the Jenkinsfile for a Java 21 and Maven project.</p>
+<p><strong>Result:</strong> automatic JUnit 5 tests and an archived JAR for each successful build.</p></div>
+<ul class="flow" aria-label="Pipeline stages"><li>GitHub webhook</li><li>Build</li><li>Test</li><li>Package JAR</li></ul>
+</article>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<dl>
+<dt>AWS</dt><dd>EC2, VPC, ALB, Auto Scaling, S3, IAM, SSM, CloudWatch, RDS, Lambda, Route 53</dd>
+<dt>CI/CD</dt><dd>Jenkins, GitHub Actions, GitHub webhooks, Maven</dd>
+<dt>Containers</dt><dd>Docker, Docker Compose, Docker Hub, Kubernetes (fundamentals)</dd>
+<dt>Linux and scripting</dt><dd>Ubuntu, Amazon Linux, Bash, Python</dd>
+<dt>Infrastructure as code</dt><dd>Terraform and Ansible (fundamentals), CloudFormation (basics)</dd>
+<dt>Networking</dt><dd>TCP/IP, DNS, load balancing, security groups, SSH</dd>
+<dt>Data and monitoring</dt><dd>MySQL, Amazon RDS, CloudWatch; DynamoDB, Prometheus and Grafana (fundamentals)</dd>
+</dl>
+</section>
+
+<section id="education">
+<h2>Education and training</h2>
+<dl>
+<dt>Aug 2026 to Feb 2027</dt><dd>AWS and DevOps course, AEM Institute, Kolkata (in progress)</dd>
+<dt>2024 to 2026</dt><dd>Master of Computer Applications, Kalyani Government Engineering College, CGPA 8.54</dd>
+<dt>2021 to 2024</dt><dd>Bachelor of Computer Applications, MAKAUT, CGPA 8.70</dd>
+<dt>Course</dt><dd>Python, Udemy</dd>
+</dl>
+</section>
+</main>
+<footer id="contact">
+<div class="wrap">
+<h2>Let’s talk</h2>
+<p>I’m based in Kalyani, West Bengal, and open to relocation within India.</p>
+<div class="btns"><a class="btn main" href="mailto:princecsdev0321@gmail.com">princecsdev0321@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/mr-prince-biswas/">LinkedIn</a><a class="btn" href="https://github.com/mrPrijat">GitHub</a></div>
+</div>
+</footer>
+<script>
+/* The résumé button appears only once resume.pdf has been uploaded */
+fetch('resume.pdf',{method:'HEAD'}).then(function(r){if(r.ok)document.getElementById('cv').hidden=false}).catch(function(){});
+</script>
+</body>
+</html>
