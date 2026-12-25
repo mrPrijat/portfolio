@@ -7,61 +7,54 @@
 <meta name="description" content="Portfolio of Prince Biswas, aspiring AWS Cloud and DevOps engineer: AWS, Jenkins, GitHub Actions and Docker projects.">
 <meta property="og:title" content="Prince Biswas | AWS Cloud and DevOps">
 <meta property="og:image" content="https://mrprijat.github.io/portfolio/profile.jpg">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2308142b'/><text x='16' y='22' font-size='15' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23e0a458'>PB</text></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
 <link href="css/style.css" rel="stylesheet">
 <script src="js/script.js" defer></script>
 </head>
 <body>
-<header>
-<nav class="wrap"><b>Prince Biswas</b><div><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
-<div class="wrap hero">
-<div class="intro">
+<aside>
+<img src="profile.jpg" alt="Portrait of Prince Biswas">
 <h1>Prince Biswas</h1>
 <p class="role">Aspiring AWS Cloud and DevOps engineer</p>
-<p>MCA graduate from Kalyani Government Engineering College. I build and automate infrastructure with AWS, Jenkins, GitHub Actions and Docker, and I’m looking for an entry-level Cloud or DevOps role.</p>
-<div class="btns"><a class="btn main" href="#projects">See my projects</a><a class="btn" href="https://github.com/mrPrijat">GitHub</a><a class="btn" href="https://www.linkedin.com/in/mr-prince-biswas/">LinkedIn</a><a class="btn" id="cv" href="resume.pdf" hidden>Download résumé</a></div>
-</div>
-<img src="profile.jpg" width="720" height="851" alt="Portrait of Prince Biswas in glasses and a black suit">
-</div>
-</header>
-<main class="wrap">
+<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<div class="btns"><a class="btn main" href="https://drive.google.com/file/d/1YCQk2KLUXtgBOX0R9MKbCMeoCRnw1Q-3/view?usp=sharing" target="_blank" rel="noopener">View my CV</a><a class="btn" href="https://github.com/mrPrijat">GitHub</a><a class="btn" href="https://www.linkedin.com/in/mr-prince-biswas/">LinkedIn</a></div>
+</aside>
+<main>
+<section id="about">
+<p class="lead">I build and automate cloud infrastructure, then test what happens when it fails.</p>
+<p class="sub">MCA graduate from Kalyani Government Engineering College, working with AWS, Jenkins, GitHub Actions and Docker. I’m looking for an entry-level Cloud or DevOps role.</p>
+</section>
 <section id="projects">
 <h2>Projects</h2>
-
 <article class="project">
-<div><h3>Highly available web app on AWS</h3><a href="https://github.com/mrPrijat/Highly-Available-Web-App-EC2-ALB-ASG">View the code and report</a></div>
-<div><p><strong>Goal:</strong> keep a website running when a server or its app fails.</p>
-<p>Built a two-AZ VPC with private subnets and NAT gateways, Apache on EC2 behind an Application Load Balancer, chained security groups, IMDSv2 and Session Manager access.</p>
-<p><strong>Result:</strong> scaled from 2 to 4 instances under load, replaced failed servers on its own and passed a simulated zone failure.</p></div>
-<ul class="flow" aria-label="Request path"><li>Visitor</li><li>Load balancer</li><li>EC2 in two zones</li><li>Auto Scaling</li></ul>
+<h3>Highly available web app on AWS</h3>
+<p>Two-AZ VPC with private subnets and NAT gateways, Apache on EC2 behind an Application Load Balancer, chained security groups, IMDSv2 and Session Manager.</p>
+<p><strong>Result:</strong> scaled from 2 to 4 instances under load, replaced failed servers and passed a simulated zone failure.</p>
+<ul class="flow"><li>Visitor</li><li>Load balancer</li><li>EC2 in two zones</li><li>Auto Scaling</li></ul>
+<a href="https://github.com/mrPrijat/Highly-Available-Web-App-EC2-ALB-ASG">View the code and report</a>
 </article>
-
 <article class="project">
-<div><h3>CI/CD pipeline for a Django notes app</h3><a href="https://github.com/mrPrijat/Django-For-DevOps-CICD">View the code</a></div>
-<div><p><strong>Goal:</strong> build and ship a Django and React app through one pipeline.</p>
-<p>Wrote a Dockerfile and a declarative Jenkinsfile, reused Groovy shared library steps, and ran the container with Docker Compose.</p>
-<p><strong>Result:</strong> a pipeline on a Jenkins agent that builds, runs and publishes the image.</p></div>
-<ul class="flow" aria-label="Pipeline stages"><li>Clone</li><li>Build image</li><li>Run with Compose</li><li>Push to Docker Hub</li></ul>
+<h3>CI/CD pipeline for a Django notes app</h3>
+<p>Dockerfile and declarative Jenkinsfile with Groovy shared library steps, running the container with Docker Compose.</p>
+<p><strong>Result:</strong> one pipeline that builds, runs and publishes the image.</p>
+<ul class="flow"><li>Clone</li><li>Build image</li><li>Run with Compose</li><li>Push to Docker Hub</li></ul>
+<a href="https://github.com/mrPrijat/Django-For-DevOps-CICD">View the code</a>
 </article>
-
 <article class="project">
-<div><h3>Static website deployment to Amazon S3</h3><a href="https://github.com/mrPrijat/staticWeb-gitHub-Action-IAM-aws-s3">View the report</a></div>
-<div><p><strong>Goal:</strong> publish a trust’s website without manual uploads.</p>
-<p>Automated deployment with GitHub Actions, a least-privilege IAM policy, GitHub Secrets and e-mail alerts with logs when a run fails.</p>
-<p><strong>Result:</strong> every push to main updates the site. CloudFront HTTPS is in progress.</p></div>
-<ul class="flow" aria-label="Deployment path"><li>git push</li><li>GitHub Actions</li><li>aws s3 sync</li><li>S3 website</li></ul>
+<h3>Static website deployment to Amazon S3</h3>
+<p>GitHub Actions deployment of a trust’s website with a least-privilege IAM policy, GitHub Secrets and e-mail alerts on failure.</p>
+<p><strong>Result:</strong> every push to main updates the site. CloudFront HTTPS is in progress.</p>
+<ul class="flow"><li>git push</li><li>GitHub Actions</li><li>aws s3 sync</li><li>S3 website</li></ul>
+<a href="https://github.com/mrPrijat/staticWeb-gitHub-Action-IAM-aws-s3">View the report</a>
 </article>
-
 <article class="project">
-<div><h3>Jenkins CI pipeline for Java</h3><a href="https://github.com/mrPrijat/java--jenkins-test">View the code and setup notes</a></div>
-<div><p><strong>Goal:</strong> build and test a Java app on every push.</p>
-<p>Set up a Jenkins controller and SSH agent on separate EC2 instances, connected a GitHub webhook and wrote the Jenkinsfile for a Java 21 and Maven project.</p>
-<p><strong>Result:</strong> automatic JUnit 5 tests and an archived JAR for each successful build.</p></div>
-<ul class="flow" aria-label="Pipeline stages"><li>GitHub webhook</li><li>Build</li><li>Test</li><li>Package JAR</li></ul>
+<h3>Jenkins CI pipeline for Java</h3>
+<p>Jenkins controller and SSH agent on separate EC2 instances, a GitHub webhook and a Jenkinsfile for a Java 21 and Maven project.</p>
+<p><strong>Result:</strong> automatic JUnit 5 tests and an archived JAR for each successful build.</p>
+<ul class="flow"><li>GitHub webhook</li><li>Build</li><li>Test</li><li>Package JAR</li></ul>
+<a href="https://github.com/mrPrijat/java--jenkins-test">View the code and setup notes</a>
 </article>
 </section>
-
 <section id="skills">
 <h2>Skills</h2>
 <dl>
@@ -74,7 +67,6 @@
 <dt>Data and monitoring</dt><dd>MySQL, Amazon RDS, CloudWatch; DynamoDB, Prometheus and Grafana (fundamentals)</dd>
 </dl>
 </section>
-
 <section id="education">
 <h2>Education and training</h2>
 <dl>
@@ -84,13 +76,11 @@
 <dt>Course</dt><dd>Python, Udemy</dd>
 </dl>
 </section>
-</main>
-<footer id="contact">
-<div class="wrap">
+<section id="contact">
 <h2>Let’s talk</h2>
-<p>I’m based in Kalyani, West Bengal, and open to relocation within India.</p>
-<div class="btns"><a class="btn main" href="mailto:princecsdev0321@gmail.com">princecsdev0321@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/mr-prince-biswas/">LinkedIn</a><a class="btn" href="https://github.com/mrPrijat">GitHub</a></div>
-</div>
-</footer>
+<p class="sub">I’m based in Kalyani, West Bengal, and open to relocation within India.</p>
+<p><a href="mailto:princecsdev0321@gmail.com">princecsdev0321@gmail.com</a></p>
+</section>
+</main>
 </body>
 </html>
