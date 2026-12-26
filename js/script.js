@@ -1,13 +1,22 @@
-// Highlight the menu link for the section on screen
-const links = document.querySelectorAll('nav a');
-const observer = new IntersectionObserver(function (entries) {
-  entries.forEach(function (entry) {
-    if (!entry.isIntersecting) return;
-    links.forEach(function (link) {
-      link.classList.toggle('on', link.hash === '#' + entry.target.id);
-    });
+const header = document.querySelector('header');
+const menu = document.getElementById('menu');
+const links = menu.querySelectorAll('a');
+document.getElementById('tog').onclick = () => menu.classList.toggle('open');
+links.forEach(a => a.onclick = () => menu.classList.remove('open'));
+function onScroll() {
+  header.classList.toggle('s', scrollY > 30);
+  let current = 'home';
+  document.querySelectorAll('section').forEach(s => {
+    if (s.getBoundingClientRect().top <= 140) current = s.id;
   });
-}, { rootMargin: '-30% 0px -60% 0px' });
-document.querySelectorAll('section').forEach(function (section) {
-  observer.observe(section);
+  links.forEach(a => a.classList.toggle('on', a.hash === '#' + current));
+}
+addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+const observer = new IntersectionObserver(entries => entries.forEach(e => {
+  if (e.isIntersecting) e.target.classList.add('in');
+}));
+document.querySelectorAll('.box, .proj, .info').forEach(el => {
+  el.classList.add('fade');
+  observer.observe(el);
 });
